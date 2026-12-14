@@ -1,0 +1,12 @@
+{
+  "name": "brieflint",
+  "version": "1.0.0",
+  "description": "Lint your assignment before your grade does. Turns a course brief into a checklist of every requirement, with quotes, and checks your submission against it.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

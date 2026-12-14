@@ -1,0 +1,16 @@
+For students whose final IT109 grade is below 5. The retake replaces the Hackathon MVP & Demo grade (60%), and your other grades stay as they are.
+Rules: the same rules and judging criteria as Unfair Weekend (unfairweekend.com). Only the dates are different. It's individual. As announced, it has to be a brand-new product with brand-new code.
+Before you start, review the course materials (especially Workshop 4 on pitching) and the Unfair Weekend rules and demo video requirements on [unfairweekend.com](https://unfairweekend.com/) and [Devpost](https://unfair-weekend.devpost.com/rules). Where this brief says something different (dates, video length, how to submit), follow this brief. Submit here on e-learning, not on Devpost.
+Dates (Lithuanian time): start coding on 10 December, 08:00. Submit this form by 15 December, 12:30.
+Your video (one link, up to 5 minutes, YouTube public or unlisted)
+
+1. Pitch (up to 3 minutes): present it yourself, with your face visible and your own voice, and show the real, working app: what it looks like and how you navigate it. You can use AI to help prepare slides or a script, but no AI avatars, AI-generated voices or AI-generated video of you. Make it clear how your product is substantially new or different from current alternatives. This is the Originality criterion, and a better design or "it exists elsewhere but not here" usually isn't enough.
+2. Oral review (up to 2 minutes): defend your decisions.
+   * What went wrong with your hackathon MVP (or why you didn't submit one), and what you changed.
+   * Which core user flow you built, and why that one.
+   * How you checked that it works.
+   * Your AI and tool setup: which AI tools and services you used, what could go wrong with them (for example, wrong outputs, personal data or costs), and how you handled it.
+
+How it's graded: we grade your video. The pitch is judged on the Unfair Weekend criteria, and the oral review on how clearly you explain and defend your decisions. Your GitHub repository is only used to check that the code is new and was written within the retake dates.
+GitHub: make your repository public, or keep it private and add Nedomas (github.com/Nedomas) as a collaborator.
+Under the course syllabus, hidden pre-built work, undisclosed reuse, or submitted output that you cannot explain and verify is treated as academic misconduct.

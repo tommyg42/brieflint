@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BriefLint: lint your assignment before your grade does</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23c2410c'/><path d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">✓</span>
+      <div>
+        <h1>BriefLint</h1>
+        <p class="tag">Lint your assignment before your grade does.</p>
+      </div>
+    </div>
+    <nav class="actions" id="topActions" hidden>
+      <button class="ghost" id="btnEdit">Edit brief</button>
+      <button class="ghost" id="btnCopy">Copy checklist</button>
+      <button id="btnShare">Share with classmates</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Step 1: paste brief -->
+    <section id="stepInput" class="card input">
+      <h2><span class="num">1</span> Paste the assignment brief</h2>
+      <p class="hint">Everything the lecturer wrote: the task, the rules, the dates. BriefLint splits it into every single requirement, with the exact quote, so nothing hides in paragraph four.</p>
+      <input id="title" class="title-input" placeholder="Name it (e.g. IT109 retake)" maxlength="120">
+      <textarea id="brief" rows="12" placeholder="Paste the brief here…"></textarea>
+      <div class="row">
+        <button id="btnLint" class="primary">Lint this brief</button>
+        <button id="btnSample" class="ghost">Try the IT109 retake brief</button>
+        <span class="privacy">Runs in your browser. Nothing is sent anywhere unless you press Share.</span>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section id="results" hidden>
+      <div class="banner" id="sharedBanner" hidden></div>
+
+      <div class="summary">
+        <div class="stat deadline" id="deadlineBox">
+          <div class="label">Deadline</div>
+          <div class="big" id="deadlineLeft">-</div>
+          <div class="small" id="deadlineWhen"></div>
+        </div>
+        <div class="stat score">
+          <div class="label">Ready to submit</div>
+          <div class="meter"><div id="meterFill"></div></div>
+          <div class="big"><span id="scorePct">0</span>%</div>
+          <div class="small"><span id="scoreMet">0</span> of <span id="scoreTotal">0</span> hard requirements confirmed</div>
+        </div>
+        <div class="stat counts" id="counts"></div>
+      </div>
+
+      <div id="warnings"></div>
+
+      <div class="layout">
+        <div class="list">
+          <div class="filters" role="tablist" id="filters"></div>
+          <ol id="reqList" class="reqs"></ol>
+        </div>
+
+        <!-- Step 2: check submission -->
+        <aside class="card check">
+          <h2><span class="num">2</span> Check your submission</h2>
+          <p class="hint">BriefLint found these limits in the brief. Fill in what you have.</p>
+          <div id="durationInputs"></div>
+          <label class="field">
+            <span>Your script or submission text <em id="wordCount"></em></span>
+            <textarea id="submission" rows="9" placeholder="Paste your script, report or answers. BriefLint highlights which requirements you actually address, and which you forgot."></textarea>
+          </label>
+          <p class="privacy">Your submission never leaves this browser.</p>
+          <div id="blocking"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/lint.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
